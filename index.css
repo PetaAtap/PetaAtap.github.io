@@ -1,0 +1,170 @@
+
+#wrapper {
+    width: 100%;
+    top: 50px;
+    height: 50px;
+    background-color: blue;
+}
+
+#ruta1 {
+    height: 50px;
+    width: 100vw;
+    display: flex;
+}
+
+header {
+    background-color: rgb(0, 12, 102);
+    height: 100px;
+    width: 100vw;
+    color: #ffffff;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    flex: 1;
+}
+
+nav {
+    margin-right: 20px;
+}
+
+main {
+    background-color: cadetblue;
+    width: 100vw;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+#ruta2 {
+    background-color: rgb(180, 215, 255);
+    width: 100%;
+    padding: 200px 0;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.image-card {
+    width: 250px;
+    text-align: center;
+    margin: 20px;
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+
+.image-card img {
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
+
+#ruta3 {
+    background-color: cadetblue;
+    width: 100%;
+    padding: 120px 0;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+#ruta3 main {
+    background-color: cadetblue;
+    width: 60%;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+#ruta3 main h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: rgb(84, 85, 100);
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 16px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+#huvuddel {
+    width: 100%;
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+
+.bilsektion {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 60px;
+    align-items: flex-start;
+}
+
+.bilsektion img {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.bil-text {
+    max-width: 700px;
+}
+
+.bil-text h2 {
+    margin-top: 0;
+}
+
+.bil-text p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+
+
+@media screen and (max-width: 800px) {
+    #ruta1 {
+        flex-direction: column;
+    }
+
+    #ruta3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #ruta3 main {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    #ruta3 nav {
+        width: 100%;
+    }
+}
