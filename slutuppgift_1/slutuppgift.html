@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Top 10 Movies</title>
+    <link rel="stylesheet" href="slutuppgift.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <h1>TOP 10 MOVIES</h1>
+
+    <nav>
+        <a href="login.html">Login</a>
+    </nav>
+
+</header>
+
+
+<section id="start">
+
+    <h2>Upptäck de bästa filmerna</h2>
+
+    <button onclick="scrollToMovies()">
+        Utforska
+    </button>
+
+</section>
+
+
+<section id="filmer">
+
+    <div class="film">
+
+        <h2>Interstellar</h2>
+        <p>En film om rymden och framtiden.</p>
+
+        <button onclick="visaInfo(this)">Visa mer</button>
+
+        <div class="info">
+            <p>År: 2014</p>
+            <p>Regissör: Christopher Nolan</p>
+        </div>
+
+    </div>
+
+
+    <div class="film">
+
+        <h2>Inception</h2>
+        <p>En film om drömmar och tankar.</p>
+
+        <button onclick="visaInfo(this)">Visa mer</button>
+
+        <div class="info">
+            <p>År: 2010</p>
+            <p>Regissör: Christopher Nolan</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer id="kontakt">
+
+    <h1>Kontaktinfo</h1>
+    <p>Hemsida: top10filmer.se</p>
+    <p>Instagram: top10filmer</p>
+    <p>Tel: 07 67 69 21</p>
+
+</footer>
+
+
+<script src="slutuppgift.js"></script>
+
+</body>
+</html>

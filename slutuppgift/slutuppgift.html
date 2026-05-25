@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Movies</title>
+    <link rel="stylesheet" href="slutuppgift.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <h1>TOP 10 MOVIES</h1>
+
+    <nav>
+        <button onclick="darkMode()">Dark Mode</button>
+    </nav>
+
+</header>
+
+
+<section id="start">
+
+    <h2>Upptäck de bästa filmerna</h2>
+
+    <p>
+        Här hittar du en lista med 10 av de mest kända filmerna genom tiderna. Klicka på varje film för att se mer information.
+    </p>
+
+    <button onclick="scrollToMovies()">
+        Utforska
+    </button>
+
+</section>
+
+<section class="hero-image">
+    <img src="img/Skärmklipp_slutuppgift.PNG" alt="Film collage">
+</section>
+
+<section id="filmer">
+
+    <div class="film">
+        <h2>Interstellar</h2>
+        <p>En film om rymden och framtiden.</p>
+        <p>Regissör: Christopher Nolan</p>
+        <p>År: 2014</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>Interstellar utspelar sig i en framtid där jorden håller på att dö och maten tar slut. En grupp astronauter skickas genom ett maskhål nära Saturnus för att hitta en ny planet där mänskligheten kan överleva. Filmen utforskar djupa teman som kärlek, tid och uppoffring. Den är känd för sina visuellt häpnadsväckande rymdscenar och sin vetenskapligt noggranna skildring av svarta hål.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>Inception</h2>
+        <p>En film om drömmar och tankar.</p>
+        <p>Regissör: Christopher Nolan</p>
+        <p>År: 2010</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>Inception följer Dom Cobb, en expert på att stjäla hemligheter från människors drömmar. Han får ett sista uppdrag – att istället plantera en idé i en persons sinne, något som kallas inception. För att lyckas måste han och hans team tränga sig allt djupare in i lager av drömmar. Filmen är känd för sin komplexa berättelse och sina minnesvärda, gravitationsdefierande actionscener.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>The Dark Knight</h2>
+        <p>Batman mot Jokern i Gotham.</p>
+        <p>Regissör: Christopher Nolan</p>
+        <p>År: 2008</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>The Dark Knight skildrar Batmans kamp mot den kaotiske och oförutsägbare brottslingen Jokern som sätter hela Gotham City i skräck. Jokern har inget tydligt mål förutom att skapa kaos och testa gränserna för mänsklig moral. Heath Ledgers tolkning av Jokern anses vara en av filmhistoriens bästa skådespelarprestationer. Filmen vann två Oscar och ses av många som den bästa superhjältefilmen någonsin.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>Forrest Gump</h2>
+        <p>En man genom historiska händelser.</p>
+        <p>Regissör: Robert Zemeckis</p>
+        <p>År: 1994</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>Forrest Gump berättar historien om en godhjärtad man från Alabama som oavsiktligt råkar befinna sig mitt i flera av USA:s viktigaste historiska ögonblick. Han spelar pingis med Kina, möter presidenter och springer tvärs över Amerika. Trots sin enkelhet besitter Forrest en visdom och ett hjärta som berör alla som möter honom. Filmen är en kärleksfull och rörande berättelse om livets slumpmässiga natur.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>Titanic</h2>
+        <p>Kärlek på ett sjunkande skepp.</p>
+        <p>Regissör: James Cameron</p>
+        <p>År: 1997</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>Titanic är en romantisk katastroffilm som utspelar sig ombord på det ökända fartyget under dess ödesdigra första resa 1912. Den rika Rose och den fattige konstnären Jack förälskar sig, trots att deras skilda samhällsklasser håller dem isär. Filmen varvar deras kärlekshistoria med den verkliga tragedin när Titanic kolliderar med ett isberg. Med elva Oscar-vinster är Titanic en av de mest prisbelönta filmerna i historien.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>The Matrix</h2>
+        <p>En simulerad verklighet.</p>
+        <p>Regissör: Lilly och Lana Wachowski</p>
+        <p>År: 1999</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>The Matrix följer hackaren Neo som en dag får veta att hela den verklighet han lever i är en datasimulering skapad av maskiner för att kontrollera mänskligheten. Han rekryteras av rebellen Morpheus för att kämpa mot systemet. Filmen revolutionerade actiongenren med sin bullet-time-teknik och filosofiska frågor om frihet och verklighet. Den anses vara en av de mest inflytelserika filmerna från 1990-talet.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>Gladiator</h2>
+        <p>Romersk hämndhistoria.</p>
+        <p>Regissör: Ridley Scott</p>
+        <p>År: 2000</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>Gladiator berättar om den romerske generalen Maximus som förrådas av den korrupte prinsen Commodus, förlorar sin familj och förvandlas till slav och gladiator. Hans enda mål blir att hämnas på mannen som tog allt ifrån honom. Filmens arenascener är spektakulära och Russell Crowes prestation gav honom en Oscar för bästa manliga huvudroll. Filmen vann totalt fem Oscar och återuppväckte intresset för episka historiska dramafilmer.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>Avatar</h2>
+        <p>En ny värld på planeten Pandora.</p>
+        <p>Regissör: James Cameron</p>
+        <p>År: 2009</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>Avatar utspelar sig på den frodiga månplaneten Pandora där den förlamade soldaten Jake Sully skickas för att infiltrera det inhemska Na'vi-folket via en avatarkropp. Han förälskar sig dock i Na'vi-kvinnan Neytiri och väljer att kämpa på deras sida. Filmen var banbrytande inom 3D-teknik och visuella effekter och blev den dittills mest inkomstbringande filmen i historien. James Cameron skapade ett helt nytt språk och en detaljerad kultur för Na'vi-folket.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>Fight Club</h2>
+        <p>En hemlig klubb med mörka regler.</p>
+        <p>Regissör: David Fincher</p>
+        <p>År: 1999</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>Fight Club följer en namnlös kontorsarbetare som lider av sömnlöshet och meningslöshet i det moderna samhället. Han träffar den karismatiske tvålsäljaren Tyler Durden och de grundar tillsammans en underjordisk slagsmålsklubb. Klubben växer snabbt och utvecklas till något långt mörkare och mer extremt än vad huvudpersonen tänkt sig. Filmen är känd för sin chockerande twist i slutet och sin skarpa samhällskritik mot konsumtionskultur.</p>
+        </div>
+    </div>
+
+    <div class="film">
+        <h2>The Shawshank Redemption</h2>
+        <p>Hopp och vänskap i fängelse.</p>
+        <p>Regissör: Frank Darabont</p>
+        <p>År: 1994</p>
+        <button onclick="visaInfo(this)">Visa mer</button>
+        <div class="info">
+            <p>The Shawshank Redemption berättar om bankiren Andy Dufresne som döms till livstids fängelse för ett mord han inte begick. I fängelset Shawshank kämpar han för att behålla sin värdighet och sitt hopp, och bygger en djup vänskap med medfången Red. Filmen är en stark berättelse om uthållighet, rättvisa och människans förmåga att aldrig ge upp. Den toppas regelbundet som den bäst betygsatta filmen någonsin på sajten IMDb.</p>
+        </div>
+    </div>
+
+</section>
+
+
+<footer id="kontakt">
+
+    <h1>Kontaktinfo</h1>
+    <p>Hemsida: top10filmer.se</p>
+    <p>Instagram: top10filmer</p>
+    <p>Tel: 07 67 69 21</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

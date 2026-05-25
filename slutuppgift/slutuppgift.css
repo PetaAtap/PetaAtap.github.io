@@ -1,0 +1,248 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0f4ff;
+}
+
+header {
+    background-color: rgb(70, 90, 180);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+header h1 {
+    font-size: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+header button {
+    padding: 8px 16px;
+    background-color: white;
+    color: rgb(70, 90, 180);
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#start {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #c8dcf5;
+}
+
+#start h2 {
+    font-size: 22px;
+}
+
+#start p {
+    font-size: 15px;
+    max-width: 500px;
+    margin: 0 auto 20px auto;
+}
+
+#start button {
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(70, 90, 180);
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#filmer {
+    padding: 20px;
+}
+
+.film {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-left: 5px solid rgb(70, 90, 180);
+}
+
+.film h2 {
+    color: rgb(70, 90, 180);
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.film p {
+    margin: 4px 0;
+    font-size: 15px;
+}
+
+.film button {
+    padding: 8px 16px;
+    background-color: rgb(70, 90, 180);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.info {
+    display: none;
+    margin-top: 10px;
+    background-color: #eef2ff;
+    padding: 10px;
+    border-left: 3px solid rgb(70, 90, 180);
+}
+
+.info p {
+    font-size: 14px;
+}
+
+footer {
+    background-color: rgb(70, 90, 180);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+body.dark {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+}
+
+body.dark header {
+    background-color: #0d0d1a;
+}
+
+body.dark header button {
+    background-color: #7eb8f7;
+    color: #0d0d1a;
+    font-weight: bold;
+}
+
+body.dark header a {
+    color: #7eb8f7;
+}
+
+body.dark #start {
+    background-color: #16213e;
+    color: #e0e0e0;
+}
+
+body.dark #start button {
+    background-color: #7eb8f7;
+    color: #0d0d1a;
+    font-weight: bold;
+}
+
+body.dark .film {
+    background-color: #2e2e3e;
+    border-color: #555;
+    border-left: 5px solid #7eb8f7;
+    color: #d0d0d0;
+}
+
+body.dark .film h2 {
+    color: #7eb8f7;
+}
+
+body.dark .film button {
+    background-color: #7eb8f7;
+    color: #0d0d1a;
+    font-weight: bold;
+}
+
+body.dark .info {
+    background-color: #3a3a4e;
+    border-left: 3px solid #7eb8f7;
+    color: #c8d8f0;
+}
+
+body.dark footer {
+    background-color: #08080f;
+    color: white;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 12px 15px;
+    }
+
+    header h1 {
+        font-size: 15px;
+    }
+
+    header a,
+    header button {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    #start {
+        padding: 40px 15px;
+    }
+
+    #start h2 {
+        font-size: 18px;
+    }
+
+    #start p {
+        font-size: 14px;
+    }
+
+    #filmer {
+        padding: 15px;
+    }
+
+    .film {
+        padding: 15px;
+    }
+
+    .film h2 {
+        font-size: 17px;
+    }
+
+    .film p,
+    .info p {
+        font-size: 13px;
+    }
+
+    .film button {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 20px 15px;
+    }
+
+    footer h1 {
+        font-size: 18px;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+
+}
+
+.hero-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}

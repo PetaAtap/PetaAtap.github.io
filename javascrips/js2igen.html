@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button id="röd">röd</button>
+    <button id="grön">grön</button>
+
+    <div id="textruta"></div>
+
+    <script>
+
+        let b1=document.getElementById("röd");
+        let b2=document.getElementById("grön");
+        let t1=document.getElementById("textruta");
+
+        b1.addEventListener("click", function() {
+        t1.innerHTML="stopp";
+        });
+
+        b2.addEventListener("click", function() {
+        t1.innerHTML="gå";
+        });
+
+    </script>
+
+</body>
+</html>
+
+
+
